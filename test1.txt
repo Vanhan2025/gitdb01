@@ -1,13 +1,14 @@
 public static void main(String[] args){
 	public class hello{
 		System.out.println("holle world！");
-		System.out.println("holle world2！");
-		System.out.println("holle world3！");
-		System.out.println("holle world4！");
+		System.out.println("holle world！1");
 		System.out.println("holle world！2");
 		System.out.println("holle world！3");
 		System.out.println("holle world！4");
 		System.out.println("holle world！5");
 		System.out.println("holle world！6");
+		System.out.println("holle world！7");
+		System.out.println("holle world！8");
+		System.out.println("holle world！9");
 	}
 }
